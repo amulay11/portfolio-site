@@ -1,0 +1,63 @@
+---
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+---
+// src/pages/index.astro
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Mulay | Software Engineering Leader - AI/ML & GenAI Portfolio</title>
+  <link rel="stylesheet" href="/src/styles/tailwind.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Navbar -->
+  <nav class="bg-white shadow">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">Abhishek Mulay</h1>
+      <ul class="flex space-x-6">
+        <li><a href="/" class="hover:text-blue-600">Home</a></li>
+        <li><a href="/about" class="hover:text-blue-600">About</a></li>
+        <li><a href="/projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="/blog" class="hover:text-blue-600">Blog</a></li>
+        <li><a href="/contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container mx-auto text-center py-20">
+    <h2 class="text-4xl font-bold mb-4">Blending 20 Years of IT Expertise with AI Innovation</h2>
+    <p class="text-lg text-gray-700 mb-6">AI/ML & GenAI Professional | Project Manager</p>
+    <a href="/projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">View My Projects</a>
+  </section>
+
+  <!-- Highlights -->
+  <section class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 py-12">
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold">20+</h3>
+      <p>Years Experience</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold">10+</h3>
+      <p>AI/ML Projects</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold">5+</h3>
+      <p>Domains Worked In</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>&copy; 2025 Abhishek Mulay. All rights reserved.</p>
+  </footer>
+</body>
+</html>
